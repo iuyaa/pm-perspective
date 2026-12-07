@@ -1,18 +1,18 @@
 {
-  "checked_on": "2026-12-02",
+  "checked_on": "2026-12-07",
   "root": "../library",
   "sources": [
     {
       "id": "deanpeters",
       "url": "https://github.com/deanpeters/Product-Manager-Skills",
-      "commit": "476ae12917b8e77609eb956bcc2203a4e4ec857d",
+      "commit": "c91f68abad52a89abffbb2e59b60a7c58e578a85",
       "skill_count": 95,
       "license": "CC-BY-NC-SA-4.0"
     },
     {
       "id": "linyindong",
       "url": "https://github.com/linyindong/platform-product-skills",
-      "commit": "d88a30bec91aad5397fa86ce4b00706650a90961",
+      "commit": "90310dc029e87e8c7fe7acd30ea2194df95d0a42",
       "skill_count": 7,
       "license": "MIT"
     },
