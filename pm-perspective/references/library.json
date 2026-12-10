@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-09",
+  "checked_on": "2026-12-10",
   "root": "../library",
   "sources": [
     {
@@ -19,7 +19,7 @@
     {
       "id": "product-on-purpose",
       "url": "https://github.com/product-on-purpose/pm-skills",
-      "commit": "8a5f3a188c7112a3e68a00ce5d035fd370247822",
+      "commit": "3638810748ff67a199ee336ddd58e882a13ea9fd",
       "skill_count": 68,
       "license": "Apache-2.0"
     },

@@ -1,6 +1,6 @@
 # PM Skills Sample Library
 
-203 sample outputs across 63 PM skills of the current 68-skill catalog. The 5 sub-agent dispatch skills have their samples at `library/sub-agent-samples/` instead of here. v2.18.0 added 12 samples across the 4 new phase skills (discover-market-sizing, define-prioritization-framework, discover-journey-map, measure-survey-analysis). Organized into three narrative threads that follow fictional product teams through the full Triple Diamond lifecycle plus the v2.15.0 Foundation Sprint and Design Sprint families. Each sample is a complete, realistic artifact that shows what a PM team would produce when invoking a pm-skills slash command against a real product context. Utility skills have single-thread samples (storevine) demonstrating their meta-skill outputs. Meeting-family skills (foundation-meeting-*) have three samples per skill (one per thread) following the SAMPLE_CREATION.md thread standards. Sprint-family skills (tool-foundation-sprint-* and tool-design-sprint-*) also have three samples per skill, with each thread carrying a coherent end-to-end FS+DS arc.
+205 sample outputs across 63 PM skills of the current 68-skill catalog. The 5 sub-agent dispatch skills have their samples at `library/sub-agent-samples/` instead of here. v2.18.0 added 12 samples across the 4 new phase skills (discover-market-sizing, define-prioritization-framework, discover-journey-map, measure-survey-analysis). Organized into three narrative threads that follow fictional product teams through the full Triple Diamond lifecycle plus the v2.15.0 Foundation Sprint and Design Sprint families. Each sample is a complete, realistic artifact that shows what a PM team would produce when invoking a pm-skills slash command against a real product context. Utility skills have single-thread samples (storevine) demonstrating their meta-skill outputs. Meeting-family skills (foundation-meeting-*) have three samples per skill (one per thread) following the SAMPLE_CREATION.md thread standards. Sprint-family skills (tool-foundation-sprint-* and tool-design-sprint-*) also have three samples per skill, with each thread carrying a coherent end-to-end FS+DS arc.
 
 ## Table of Contents
 
@@ -21,7 +21,7 @@
 
 ## What Is This?
 
-This folder contains 203 sample outputs, decomposing by release cohort as follows (115 pre-v2.15.0 + 45 v2.15.0 Sprint Skills additions + 12 v2.18.0 content-skill additions + 3 v2.23.0 foundation addition + 3 v2.26.0 workflow-builder addition + 18 v2.28.0 foundation addition + 3 v2.29.0 foundation addition + 2 v2.33.0 project-memory pair + 1 v2.33.0 Model Choice sample + 1 Model Trace Capture follow-on sample):
+This folder contains 205 sample outputs, decomposing by release cohort as follows (115 pre-v2.15.0 + 45 v2.15.0 Sprint Skills additions + 12 v2.18.0 content-skill additions + 3 v2.23.0 foundation addition + 3 v2.26.0 workflow-builder addition + 18 v2.28.0 foundation addition + 3 v2.29.0 foundation addition + 2 v2.33.0 project-memory pair + 1 v2.33.0 Model Choice sample + 1 Model Trace Capture follow-on sample + 1 Agent Execution Contract follow-on sample + 1 v2.36.0 AI Behavior and Evaluation sample):
 
 **Pre-v2.15.0 (115 samples):**
 
@@ -58,11 +58,17 @@ This folder contains 203 sample outputs, decomposing by release cohort as follow
 
 - **3 foundation-build-risk-review samples** - 1 per thread (storevine bulk price-update feature request, brainshelf AI auto-tagging idea, workbench enterprise knowledge-base bet); each a Build Risk Review with a single biggest risk, a graded evidence ledger, a verdict, and a no-code validation step
 
-**AI conditional-section follow-on (1 sample):**
+**AI conditional-section follow-on (2 samples):**
 
 - **1 measure-instrumentation-spec sample** - Brainshelf Resurface explanation diagnostics, demonstrating Model Trace Capture and planned claim-level QA coverage
 
-75 + 12 + 3 + 7 + 15 + 3 + 21 + 21 + 3 + 12 + 3 + 3 + 18 + 3 + 2 + 1 + 1 = 203 itemized, which matches the on-disk corpus exactly. If you add a sample, update the headline total, its release cohort, and this line together.
+- **1 deliver-prd sample** - Brainshelf send-time controls, demonstrating the Agent Execution Contract section for an executor working without the authoring context
+
+**v2.36.0 AI conditional-section addition (1 sample):**
+
+- **1 deliver-prd AI Behavior and Evaluation sample** - a Workbench Blueprints Assist PRD, the AI Behavior and Evaluation variant of the original Workbench PRD sample. Refusal and abstention are written as evidenced release requirements, and the evaluation plan names its slices and floors instead of borrowing a case count
+
+75 + 12 + 3 + 7 + 15 + 3 + 21 + 21 + 3 + 12 + 3 + 3 + 18 + 3 + 2 + 1 + 2 + 1 = 205 itemized, which matches the on-disk corpus exactly. If you add a sample, update the headline total, its release cohort, and this line together.
 
 The samples serve two purposes:
 
@@ -176,7 +182,7 @@ For machine-readable per-thread metadata (identity, stage, prompt style, charact
 
 ## Browse by Skill
 
-Each row links to three sample outputs for the same skill, one per thread, with additional variants described below. The foundation-persona skill has expanded coverage: 4 samples per thread (product brief, product detailed, marketing brief, marketing detailed) to demonstrate both modes at both depth levels. And `discover-interview-synthesis` and `deliver-prd` each carry a second Storevine sample, suffixed `_sms-optin`, which together demonstrate the project-memory handoff: the synthesis records its personas, and the PRD written afterward reads them instead of having them pasted in. Read the two Prompt blocks side by side; that contrast is the point of the pair. The Brainshelf instrumentation spec also has a model-trace variant covering diagnostic capture for generated Resurface explanations.
+Each row links to three sample outputs for the same skill, one per thread, with additional variants described below. The foundation-persona skill has expanded coverage: 4 samples per thread (product brief, product detailed, marketing brief, marketing detailed) to demonstrate both modes at both depth levels. And `discover-interview-synthesis` and `deliver-prd` each carry a second Storevine sample, suffixed `_sms-optin`, which together demonstrate the project-memory handoff: the synthesis records its personas, and the PRD written afterward reads them instead of having them pasted in. Read the two Prompt blocks side by side; that contrast is the point of the pair. The Brainshelf instrumentation spec also has a model-trace variant covering diagnostic capture for generated Resurface explanations. The Brainshelf `deliver-prd` sample also has a second sample, suffixed `_send-time-controls`, covering send-time controls and quiet hours and demonstrating the Agent Execution Contract section.
 
 | Phase | Skill | What It Produces | Storevine | Brainshelf | Workbench |
 |-------|-------|-----------------|-----------|------------|-----------|
@@ -316,6 +322,7 @@ The Brainshelf thread follows the PM team building **Resurface**, a contextual m
 | Develop | [adr](develop-adr/sample_develop-adr_brainshelf_topic-matching-model.md) | ADR: OpenAI text-embedding-3-small selected for Resurface topic matching, with the reversal cost of the pgvector index recorded |
 | Develop | [design-rationale](develop-design-rationale/sample_develop-design-rationale_brainshelf_resurface.md) | Email digest + in-app card chosen over push notification for resurface delivery |
 | Deliver | [prd](deliver-prd/sample_deliver-prd_brainshelf_resurface.md) | PRD: Brainshelf Resurface with Apple Mail Privacy handling and privacy review |
+| Deliver | [prd](deliver-prd/sample_deliver-prd_brainshelf_send-time-controls.md) | PRD: Brainshelf send-time controls with quiet hours and an Agent Execution Contract handoff |
 | Deliver | [user-stories](deliver-user-stories/sample_deliver-user-stories_brainshelf_resurface.md) | PM who reads extensively but forgets to revisit saved research |
 | Deliver | [edge-cases](deliver-edge-cases/sample_deliver-edge-cases_brainshelf_resurface.md) | No reading history, paywalled items, quiet hours, locale mismatch |
 | Deliver | [launch-checklist](deliver-launch-checklist/sample_deliver-launch-checklist_brainshelf_resurface.md) | Email opt-in flow, Apple Mail Privacy handling, privacy policy update, App Store review |
@@ -337,7 +344,7 @@ The Brainshelf thread follows the PM team building **Resurface**, a contextual m
 
 Series B, ~200 employees, ~500 enterprise customers. Competes with Atlassian Confluence, Notion, Coda, Monday.com, and Basecamp.
 
-The Workbench thread follows the PM team building **Blueprints**, reusable document templates with required sections and role-based approval gates for enterprise teams. The arc runs from team lead interviews on Confluence fatigue through a GA launch retrospective and a pivot decision to narrow focus to ops/compliance teams. Prompts are the most complete and structured in the library, reflecting an enterprise PM who operates with a full stakeholder map and quantified baselines.
+The Workbench thread follows the PM team building **Blueprints**, reusable document templates with required sections and role-based approval gates for enterprise teams. The arc runs from team lead interviews on Confluence fatigue through a GA launch retrospective and a pivot decision to narrow focus to ops/compliance teams. A second deliver-prd sample continues past the pivot: Blueprints Assist, the first sample whose output comes from a model, carrying the AI Behavior and Evaluation section with refusal and abstention as evidenced release requirements. Prompts are the most complete and structured in the library, reflecting an enterprise PM who operates with a full stakeholder map and quantified baselines.
 
 | Phase | Skill | Description |
 |-------|-------|-------------|
@@ -366,6 +373,7 @@ The Workbench thread follows the PM team building **Blueprints**, reusable docum
 | Develop | [adr](develop-adr/sample_develop-adr_workbench_blueprints.md) | ADR: Yjs CRDTs selected for offline-first support and performance |
 | Develop | [design-rationale](develop-design-rationale/sample_develop-design-rationale_workbench_blueprints.md) | Guided wizard chosen over blank canvas for Blueprint creation flow |
 | Deliver | [prd](deliver-prd/sample_deliver-prd_workbench_blueprints.md) | PRD: Workbench Blueprints with SSO provisioning and enterprise approval gates |
+| Deliver | [prd - AI Behavior and Evaluation](deliver-prd/sample_deliver-prd_workbench_blueprints-ai-section-drafting.md) | PRD: Blueprints Assist AI section drafting, with refusal and abstention behavior tied to release evidence |
 | Deliver | [user-stories](deliver-user-stories/sample_deliver-user-stories_workbench_blueprints.md) | Enterprise ops manager (creator) and department head (approver) personas |
 | Deliver | [edge-cases](deliver-edge-cases/sample_deliver-edge-cases_workbench_blueprints.md) | Required section deleted post-approval, approver role revoked, version conflict |
 | Deliver | [launch-checklist](deliver-launch-checklist/sample_deliver-launch-checklist_workbench_blueprints.md) | SSO tenant testing, IT admin provisioning guide, Confluence migration communication |
