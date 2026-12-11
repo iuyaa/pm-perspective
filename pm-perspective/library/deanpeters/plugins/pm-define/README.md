@@ -29,6 +29,7 @@ Hypotheses, probes, experiments, measurement
 
 Positioning and competitive sales tools
 
+- [`competitive-matrix`](skills/competitive-matrix/METHOD.md)
 - [`positioning-statement`](skills/positioning-statement/METHOD.md)
 - [`positioning-workshop`](skills/positioning-workshop/METHOD.md)
 - [`battle-card-builder`](skills/battle-card-builder/METHOD.md)

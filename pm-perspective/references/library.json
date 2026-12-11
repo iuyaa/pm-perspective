@@ -1,12 +1,12 @@
 {
-  "checked_on": "2026-12-10",
+  "checked_on": "2026-12-11",
   "root": "../library",
   "sources": [
     {
       "id": "deanpeters",
       "url": "https://github.com/deanpeters/Product-Manager-Skills",
-      "commit": "837706eb44961c80c651652d7fe6c06dfd10a78c",
-      "skill_count": 95,
+      "commit": "222e27f4101d38146583874a92720593679dd809",
+      "skill_count": 97,
       "license": "CC-BY-NC-SA-4.0"
     },
     {
@@ -19,7 +19,7 @@
     {
       "id": "product-on-purpose",
       "url": "https://github.com/product-on-purpose/pm-skills",
-      "commit": "3638810748ff67a199ee336ddd58e882a13ea9fd",
+      "commit": "3c3f17a1ca290f05b6aca5c7be0012711756be14",
       "skill_count": 68,
       "license": "Apache-2.0"
     },

@@ -136,13 +136,13 @@ This block is generated from `pm-skills.config.yaml`. Don't edit it here; run
 **Define** (Discover + Define): Shape a solution worth building and test the bet.
 
 - **De-risk** (Hypotheses, probes, experiments, measurement): [`derisk-measurement-advisor`](../derisk-measurement-advisor/METHOD.md), [`lean-ux-canvas`](../lean-ux-canvas/METHOD.md), [`pol-probe-advisor`](../pol-probe-advisor/METHOD.md), [`pol-probe`](../pol-probe/METHOD.md), [`recommendation-canvas`](../recommendation-canvas/METHOD.md), [`epic-hypothesis`](../epic-hypothesis/METHOD.md)
-- **Differentiate** (Positioning and competitive sales tools): [`positioning-statement`](../positioning-statement/METHOD.md), [`positioning-workshop`](../positioning-workshop/METHOD.md), [`battle-card-builder`](../battle-card-builder/METHOD.md)
+- **Differentiate** (Positioning and competitive sales tools): [`competitive-matrix`](../competitive-matrix/METHOD.md), [`positioning-statement`](../positioning-statement/METHOD.md), [`positioning-workshop`](../positioning-workshop/METHOD.md), [`battle-card-builder`](../battle-card-builder/METHOD.md)
 
 **Develop** (Create): Turn the chosen solution into buildable work.
 
 - **Document** (PRDs, press releases, storyboards): [`prd-development`](../prd-development/METHOD.md), [`press-release`](../press-release/METHOD.md), [`storyboard`](../storyboard/METHOD.md)
 - **Draft** (User stories, splitting, story mapping, epic breakdown): [`user-story`](../user-story/METHOD.md), [`user-story-splitting`](../user-story-splitting/METHOD.md), [`user-story-mapping`](../user-story-mapping/METHOD.md), [`user-story-mapping-workshop`](../user-story-mapping-workshop/METHOD.md), [`epic-breakdown-advisor`](../epic-breakdown-advisor/METHOD.md)
-- **Decide** (Prioritization and roadmaps): [`prioritization-advisor`](../prioritization-advisor/METHOD.md), [`roadmap-planning`](../roadmap-planning/METHOD.md)
+- **Decide** (Prioritization and roadmaps): [`prioritization-advisor`](../prioritization-advisor/METHOD.md), [`roadmap-planning`](../roadmap-planning/METHOD.md), [`now-next-later-roadmap`](../now-next-later-roadmap/METHOD.md)
 - **Delegate** (Work with AI agents: orchestration, context engineering, readiness): [`agent-orchestration-advisor`](../agent-orchestration-advisor/METHOD.md), [`ai-shaped-readiness-advisor`](../ai-shaped-readiness-advisor/METHOD.md), [`context-engineering-advisor`](../context-engineering-advisor/METHOD.md)
 - **Drumbeat** (Execution rhythm: backlog refinement, sprint planning, release readiness): [`backlog-refinement-advisor`](../backlog-refinement-advisor/METHOD.md), [`sprint-planning`](../sprint-planning/METHOD.md), [`release-readiness`](../release-readiness/METHOD.md)
 
